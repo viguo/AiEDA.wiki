@@ -1,29 +1,28 @@
-'''AiEDA'''<br>
-== Target ==
-<big>Build an JSON based  EDA database</big> .<br>
-# Python, perl, tcl ,java and C could use easily<br>
-<big>Build object oriented interface.</big><br>
-# With class floorplan ,inst, net  and pins<br>
-<big>Friendly interface to deeplearning</big> <br>
+# AiEDA
+## Target 
+### Build an JSON based  EDA database
+* Python, perl, tcl ,java and C could use easily<br>
+### Build object oriented interface.
+*  With class floorplan ,inst, net  and pins<br>
+### Friendly interface to deeplearning
 
+## Input database 
+* Design related : Netlist, DEF, constraints
+* Library related :lef , lib <br>
+* Target related :  timing report, icc physical report 
 
-== Input database ==
-<big>Design related :</big> Netlist, DEF, constraints<br>
-<big>Library related :</big> lef , lib <br>
-<big>Target related :</big>  timing report, icc physical report <br>
-
-== Object ==
-<big>Fplan :</big>
-Die size, row, track<br>
-<big>Inst :</big>
-Location, status ,oritent<br>
-<big>Net :</big>
-Pin,  status, length <br>
-<big>Pin :</big>
-Net,  timing, inst<br>
-<big>Json2obj</big><br>
-== application ==
-Initial the class <br>
-Get data from the class.<br>
-Operate the class with method.<br>
-Write the result to different format <br>.
+## Object 
+### Fplan :
+* Die size, row, track<br>
+### Inst :
+* Location, status ,oritent
+### Net :
+### Pin,  status, length <br>
+### Pin :
+* Net,  timing, inst<br>
+### Json2obj
+## application
+* Initial the class 
+* Get data from the class.
+* Operate the class with method.
+* Write the result to different format 
